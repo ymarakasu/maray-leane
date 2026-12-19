@@ -152,6 +152,306 @@
                     font-size: 18px;
                 }
             }
+            /* ===================================
+               RESPONSIVE DESIGN IMPROVEMENTS
+            =================================== */
+
+            /* General */
+            html {
+                scroll-behavior: smooth;
+            }
+
+            body {
+                overflow-x: hidden;
+            }
+
+            img {
+                max-width: 100%;
+            }
+
+            /* Navbar */
+            .navbar-brand {
+                max-width: 75%;
+            }
+
+            .navbar-brand h4 {
+                font-size: clamp(20px, 3vw, 36px);
+                white-space: nowrap;
+            }
+
+            .navbar-toggler {
+                border: none;
+            }
+
+            .navbar-toggler:focus {
+                box-shadow: none;
+            }
+
+            /* Carousel */
+            .carousel-header .carousel-item {
+                position: relative;
+                height: 85vh;
+                min-height: 450px;
+            }
+
+            .carousel-header .carousel-item > img {
+                width: 100%;
+                height: 100%;
+                object-fit: cover;
+                object-position: center;
+            }
+
+            .carousel-header .carousel-caption {
+                position: absolute;
+                inset: 0;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                padding: 20px;
+                background: rgba(0, 0, 0, 0.25);
+            }
+
+            .carousel-caption h1 {
+                font-size: clamp(32px, 6vw, 80px);
+                line-height: 1.2;
+            }
+
+            .carousel-caption h4 {
+                font-size: clamp(12px, 2vw, 22px);
+            }
+
+            /* About */
+            .tab-class {
+                width: 100%;
+            }
+
+            .tab-class .nav {
+                display: flex;
+                flex-wrap: wrap;
+                gap: 10px;
+            }
+
+            .tab-class .nav-item {
+                flex: 1;
+            }
+
+            .tab-class .nav-item a {
+                justify-content: center;
+                width: 100%;
+                margin: 0 !important;
+            }
+
+            .tab-class .nav-item span {
+                width: auto !important;
+                padding: 0 15px;
+            }
+
+            .tab-pane img {
+                max-width: 180px;
+                height: auto;
+                object-fit: cover;
+            }
+
+            /* Story */
+            .story-timeline img {
+                width: 100%;
+                height: auto;
+                object-fit: cover;
+            }
+
+            .story-timeline .row {
+                margin-bottom: 20px;
+            }
+
+            /* Pinterest Gallery */
+            .pinterest-gallery {
+                column-count: 4;
+                column-gap: 15px;
+            }
+
+            .gallery-item {
+                break-inside: avoid;
+                margin-bottom: 15px;
+                overflow: hidden;
+                border-radius: 12px;
+            }
+
+            .gallery-item img {
+                width: 100%;
+                height: auto;
+                display: block;
+            }
+
+            /* Tablet */
+            @media (max-width: 991.98px) {
+
+                .carousel-header .carousel-item {
+                    height: 65vh;
+                    min-height: 400px;
+                }
+
+                .pinterest-gallery {
+                    column-count: 3;
+                }
+
+                .navbar-collapse {
+                    background: #fff;
+                    padding: 15px;
+                }
+
+                .navbar-nav {
+                    text-align: center;
+                }
+
+                .navbar-nav .nav-link {
+                    padding: 12px;
+                }
+            }
+
+            /* Mobile */
+            @media (max-width: 767.98px) {
+
+                /* Navbar */
+                .navbar-brand h4 {
+                    font-size: 23px;
+                }
+
+                /* Carousel */
+                .carousel-header .carousel-item {
+                    height: 65vh;
+                    min-height: 350px;
+                }
+
+                .carousel-caption {
+                    padding: 15px !important;
+                }
+
+                .carousel-caption h1 {
+                    font-size: 36px;
+                    line-height: 1.3;
+                    margin-bottom: 15px !important;
+                }
+
+                .carousel-caption h4 {
+                    font-size: 14px;
+                    letter-spacing: 1px !important;
+                }
+
+                .carousel-caption .mb-5 {
+                    margin-bottom: 15px !important;
+                }
+
+                /* About */
+                .container-fluid.py-5 {
+                    padding-top: 35px !important;
+                    padding-bottom: 35px !important;
+                }
+
+                .container.py-5 {
+                    padding-top: 20px !important;
+                    padding-bottom: 20px !important;
+                }
+
+                .row.g-5 {
+                    --bs-gutter-y: 25px;
+                }
+
+                .display-5 {
+                    font-size: 30px;
+                }
+
+                .fs-5 {
+                    font-size: 16px !important;
+                    line-height: 1.7;
+                }
+
+                .tab-class {
+                    padding: 15px !important;
+                }
+
+                .tab-pane .d-flex {
+                    flex-direction: column;
+                    align-items: center;
+                    text-align: center;
+                }
+
+                .tab-pane .me-4 {
+                    margin-right: 0 !important;
+                    margin-bottom: 15px;
+                }
+
+                .tab-pane .text-start {
+                    text-align: center !important;
+                }
+
+                .tab-pane img {
+                    max-width: 160px;
+                }
+
+                /* Story */
+                .story-timeline .row {
+                    margin-bottom: 25px;
+                }
+
+                .story-timeline .col-md-6 {
+                    padding: 10px !important;
+                    border: none !important;
+                }
+
+                .story-timeline .bg-secondary {
+                    padding: 20px !important;
+                    border-radius: 10px;
+                }
+
+                .story-timeline img {
+                    border-radius: 10px;
+                }
+
+                .story h1 {
+                    font-size: 32px;
+                }
+
+                /* Gallery */
+                .pinterest-gallery {
+                    column-count: 2;
+                    column-gap: 10px;
+                }
+
+                .gallery-item {
+                    margin-bottom: 10px;
+                    border-radius: 8px;
+                }
+
+                /* Footer */
+                .copyright {
+                    text-align: center;
+                }
+            }
+
+            /* Small Mobile */
+            @media (max-width: 380px) {
+
+                .navbar-brand h4 {
+                    font-size: 19px;
+                }
+
+                .carousel-caption h1 {
+                    font-size: 29px;
+                }
+
+                .carousel-caption h4 {
+                    font-size: 12px;
+                }
+
+                .pinterest-gallery {
+                    column-count: 2;
+                    column-gap: 8px;
+                }
+
+                .gallery-item {
+                    margin-bottom: 8px;
+                }
+            }
         </style>
     </head>
 
@@ -182,9 +482,6 @@
                                 <a href="#weddingStory" class="nav-item nav-link">Story</a>
                                 <a href="#weddingTimeline" class="nav-item nav-link">Timeline</a>
                                 <a href="#weddingGallery" class="nav-item nav-link">Gallery</a>
-                            </div>
-                            <div class="d-flex align-items-center flex-nowrap pt-xl-0">
-                                <a href="#weddingRsvp" class="btn btn-primary btn-primary-outline-0 py-2 px-4 ms-4">Book Attendance</a>
                             </div>
                         </div>
                     </nav>
@@ -371,7 +668,7 @@
 
 
         <!--- Wedding Date -->
-        <div class="container-fluid wedding-date-bg position-relative py-5">
+     <!--    <div class="container-fluid wedding-date-bg position-relative py-5">
             <div class="anniversary-container">
 
                 <div class="anniversary-date">
@@ -407,7 +704,7 @@
                 </div>
 
             </div>
-        </div>
+        </div> -->
             <!-- <div class="container py-5 wow zoomIn" data-wow-delay="0.1s">
                 <div class="text-center bg-light p-5">
                     <div class="wedding-date-content">
@@ -497,7 +794,7 @@
                         <img src="img/gallery13.jpeg" alt="Gallery Image">
                     </div>
 
-                    <div class="gallery-item">
+                   <!--  <div class="gallery-item">
                         <img src="img/gallery14.jpeg" alt="Gallery Image">
                     </div>
 
@@ -511,11 +808,11 @@
 
                     <div class="gallery-item">
                         <img src="img/gallery17.jpeg" alt="Gallery Image">
-                    </div>
+                    </div> -->
 
-                    <div class="gallery-item">
+                    <!-- <div class="gallery-item">
                         <img src="img/gallery18.jpeg" alt="Gallery Image">
-                    </div>
+                    </div> -->
 
                     <div class="gallery-item">
                         <img src="img/gallery19.jpeg" alt="Gallery Image">
@@ -615,7 +912,7 @@
     //     "2026-12-21T00:00:00+08:00"
     // ).getTime();
     // TEST MODE: Countdown starts at 1 minute
-const targetDate = Date.now() + (1 * 60 * 1000);
+/*const targetDate = Date.now() + (1 * 60 * 1000);
 
     function updateCountdown() {
 
@@ -654,5 +951,5 @@ const targetDate = Date.now() + (1 * 60 * 1000);
 
     updateCountdown();
 
-    setInterval(updateCountdown, 1000);
+    setInterval(updateCountdown, 1000);*/
 </script>
