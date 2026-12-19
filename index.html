@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Anniversary Countdown</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #eeeeee;
+            color: #222;
+        }
+
+        .countdown-container {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 20px;
+            box-sizing: border-box;
+        }
+
+        .event-date {
+            font-size: 14px;
+            letter-spacing: 3px;
+            margin-bottom: 25px;
+        }
+
+        .event-title {
+            font-family: "Brush Script MT", cursive;
+            font-size: clamp(32px, 6vw, 55px);
+            margin: 0 0 25px;
+        }
+
+        .countdown {
+            display: flex;
+            justify-content: center;
+            gap: 22px;
+            flex-wrap: wrap;
+        }
+
+        .time-box {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .time-box span {
+            font-size: 28px;
+            font-variant-numeric: tabular-nums;
+        }
+
+        .time-box label {
+            font-size: 22px;
+        }
+
+        .launch-button {
+            margin-top: 45px;
+            padding: 14px 35px;
+            border: none;
+            border-radius: 8px;
+            background: #333;
+            color: white;
+            font-size: 16px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .launch-button:disabled {
+            background: #aaaaaa;
+            cursor: not-allowed;
+            opacity: 0.6;
+        }
+
+        .launch-button:not(:disabled):hover {
+            background: #555;
+            transform: translateY(-2px);
+        }
+
+        @media (max-width: 480px) {
+            .countdown {
+                gap: 12px;
+            }
+
+            .time-box span {
+                font-size: 23px;
+            }
+
+            .time-box label {
+                font-size: 16px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="countdown-container">
+
+    <div class="event-date">
+        December 21, 2026
+    </div>
+
+    <h1 class="event-title">
+        Our First Anniversary
+    </h1>
+
+    <div class="countdown" role="timer">
+
+        <div class="time-box">
+            <span id="days">00</span>
+            <label>Days</label>
+        </div>
+
+        <div class="time-box">
+            <span id="hours">00</span>
+            <label>Hours</label>
+        </div>
+
+        <div class="time-box">
+            <span id="minutes">00</span>
+            <label>Mins</label>
+        </div>
+
+        <div class="time-box">
+            <span id="seconds">00</span>
+            <label>Secs</label>
+        </div>
+
+    </div>
+
+    <button
+        id="launchButton"
+        class="launch-button"
+        type="button"
+        disabled>
+        Coming Soon
+    </button>
+
+</div>
+
+<script>
+    // CONFIGURATION
+    const targetDate = new Date(
+        "2026-12-21T00:00:00+08:00"
+    ).getTime();
+
+    // Replace with your destination URL
+    const destinationURL = "anniversary.html";
+
+    const launchButton = document.getElementById("launchButton");
+
+    function updateCountdown() {
+        const now = Date.now();
+        const remaining = Math.max(0, targetDate - now);
+
+        const days = Math.floor(remaining / 86400000);
+        const hours = Math.floor((remaining % 86400000) / 3600000);
+        const minutes = Math.floor((remaining % 3600000) / 60000);
+        const seconds = Math.floor((remaining % 60000) / 1000);
+
+        document.getElementById("days").textContent =
+            String(days).padStart(2, "0");
+
+        document.getElementById("hours").textContent =
+            String(hours).padStart(2, "0");
+
+        document.getElementById("minutes").textContent =
+            String(minutes).padStart(2, "0");
+
+        document.getElementById("seconds").textContent =
+            String(seconds).padStart(2, "0");
+
+        if (remaining === 0) {
+            launchButton.disabled = false;
+            launchButton.textContent = "Happy Anniversary!";
+            clearInterval(countdownInterval);
+        }
+    }
+
+    launchButton.addEventListener("click", function () {
+        if (!launchButton.disabled && Date.now() >= targetDate) {
+            window.location.href = destinationURL;
+        }
+    });
+
+    const countdownInterval = setInterval(updateCountdown, 50);
+
+    updateCountdown();
+</script>
+
+</body>
+</html>

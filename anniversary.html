@@ -1,0 +1,656 @@
+<!DOCTYPE html>
+<html lang="en">
+
+    <head>
+        <meta charset="utf-8">
+        <title>1st Anniversary</title>
+        <meta content="width=device-width, initial-scale=1.0" name="viewport">
+        <meta content="" name="keywords">
+        <meta content="" name="description">
+
+        <!-- Google Web Fonts -->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Open+Sans:wght@400;500;600&family=Petit+Formal+Script&display=swap" rel="stylesheet"> 
+
+        <!-- Icon Font Stylesheet -->
+        <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.15.4/css/all.css"/>
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet">
+
+        <!-- Libraries Stylesheet -->
+        <link href="lib/animate/animate.min.css" rel="stylesheet">
+        <link href="lib/lightbox/css/lightbox.min.css" rel="stylesheet">
+
+
+        <!-- Customized Bootstrap Stylesheet -->
+        <link href="css/bootstrap.min.css" rel="stylesheet">
+
+        <!-- Template Stylesheet -->
+        <link href="css/style.css" rel="stylesheet">
+        <style type="text/css">
+            .bg-primary{
+                background-color:#1e3a3d !important
+            }
+            .bg-secondary{
+                background-color:#fe6f20 !important
+            }
+            .wedding-date-bg .wedding-date {
+                width: 100%;
+                position: relative;
+                overflow: hidden;
+                background: linear-gradient(rgba(255, 255, 255, 0.5), rgba(255, 255, 255, 0.5)), url(img/shoes.jpg) center;
+                object-fit: cover;
+                background-repeat: no-repeat;
+            }
+            .border-secondary{
+                border-color:#1e3a3d !important
+            }
+            .border-success{
+                border-color:#fe6f20 !important
+            }
+            .btn-primary{
+                color:#000;
+                background-color:#fe6f20;
+                border-color:#fe6f20}
+
+
+            .pinterest-gallery {
+                column-count: 4;
+                column-gap: 15px;
+            }
+
+            .gallery-item {
+                break-inside: avoid;
+                margin-bottom: 15px;
+                overflow: hidden;
+                border-radius: 12px;
+                position: relative;
+            }
+
+            .gallery-item img {
+                width: 100%;
+                height: auto;
+                display: block;
+                transition: transform 0.3s ease;
+            }
+
+            .gallery-item:hover img {
+                transform: scale(1.05);
+            }
+
+            /* Tablet */
+            @media (max-width: 992px) {
+                .pinterest-gallery {
+                    column-count: 3;
+                }
+            }
+
+            /* Mobile */
+            @media (max-width: 768px) {
+                .pinterest-gallery {
+                    column-count: 2;
+                }
+            }
+
+            @media (max-width: 480px) {
+                .pinterest-gallery {
+                    column-count: 1;
+                }
+            }    
+
+            .anniversary-container {
+                background: #eeeeee;
+                text-align: center;
+                padding: 50px 15px 80px;
+                color: #222;
+            }
+
+            .anniversary-date {
+                font-size: 14px;
+                letter-spacing: 3px;
+                margin-bottom: 25px;
+            }
+
+            .anniversary-title {
+                font-family: "Brush Script MT", cursive;
+                font-size: 48px;
+                font-weight: normal;
+                margin-bottom: 20px;
+            }
+
+            .countdown {
+                display: flex;
+                justify-content: center;
+                gap: 25px;
+            }
+
+            .time-box {
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .time-box span {
+                font-size: 28px;
+            }
+
+            .time-box label {
+                font-size: 26px;
+                margin-top: 8px;
+            }
+
+            @media (max-width: 480px) {
+                .anniversary-title {
+                    font-size: 34px;
+                }
+
+                .countdown {
+                    gap: 15px;
+                }
+
+                .time-box label {
+                    font-size: 18px;
+                }
+            }
+        </style>
+    </head>
+
+    <body data-bs-spy="scroll" data-bs-target="#navBar" id="weddingHome">
+
+        <!-- Spinner Start -->
+        <div id="spinner" class="show w-100 vh-100 bg-white position-fixed translate-middle top-50 start-50  d-flex align-items-center justify-content-center">
+            <div class="spinner-grow text-primary" role="status"></div>
+        </div>
+        <!-- Spinner End -->
+
+
+        <!-- Navbar start -->
+        <div class="container-fluid sticky-top px-0">
+            <div class="container-fluid">
+                <div class="container px-0">
+                    <nav class="navbar navbar-light navbar-expand-xl" id="navBar">
+                        <a href="index.html" class="navbar-brand">
+                            <h4 class="text-primary display-6 fw-bold mb-0">Maray<strong class="text-secondary">&</strong>Leane</h4>
+                        </a>
+                        <button class="navbar-toggler py-2 px-3" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse">
+                            <span class="fa fa-bars text-primary"></span>
+                        </button>
+                        <div class="collapse navbar-collapse py-3" id="navbarCollapse">
+                            <div class="navbar-nav mx-auto border-top">
+                                <a href="#weddingHome" class="nav-item nav-link active">Home</a>
+                                <!-- <a href="#weddingAbout" class="nav-item nav-link">About</a> -->
+                                <a href="#weddingStory" class="nav-item nav-link">Story</a>
+                                <a href="#weddingTimeline" class="nav-item nav-link">Timeline</a>
+                                <a href="#weddingGallery" class="nav-item nav-link">Gallery</a>
+                            </div>
+                            <div class="d-flex align-items-center flex-nowrap pt-xl-0">
+                                <a href="#weddingRsvp" class="btn btn-primary btn-primary-outline-0 py-2 px-4 ms-4">Book Attendance</a>
+                            </div>
+                        </div>
+                    </nav>
+                </div>
+            </div>
+        </div>
+        <!-- Navbar End -->
+
+
+
+        <!-- Carousel Start -->
+        <div class="container-fluid carousel-header px-0">
+            <div id="carouselId" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-inner" role="listbox">
+                    <div class="carousel-item active">
+                        <img src="img/carousel1.jpg" class="img-fluid" alt="Image">
+                        <div class="carousel-caption">
+                            <div class="p-3 mx-auto animated zoomIn" style="max-width: 900px;">
+                                <div class="d-inline-block border-end-0 border-start-0 border-secondary p-2 mb-4" style="border-style: double;">
+                                    <h4 class="text-white  fw-bold mb-0" style="letter-spacing: 3px;">Our First Anniversary</h4>
+                                </div>
+                                <h1 class="display-1 text-capitalize text-white mb-3">Maray <i class="fa fa-heart text-primary"></i> Leane</h1>
+                                <div class="d-inline-block border-end-0 border-start-0 border-secondary p-2 mb-5" style="border-style: double;">
+                                    <!-- <h4 class="text-white fw-bold mb-0" style="letter-spacing: 3px;">December 21</h4> -->
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+    
+                    
+                </div>
+                
+            </div>
+        </div>
+        <!-- Carousel End -->
+
+
+        <!-- About Start -->
+        <div class="container-fluid position-relative overflow-hidden bg-primary py-5">
+            <!-- <img src="img/bg-flower.png" class="img-fluid position-absolute top-0" style="right: -15px; transform: rotate(270deg); opacity: 0.5;" alt=""> -->
+            <!-- <img src="img/bg-flower.png" class="img-fluid position-absolute" style="bottom: 10px; left: -15px; transform: rotate(90deg); opacity: 0.5;" alt=""> -->
+            <div class="container py-5 position-relative">
+                <div class="row g-5 align-items-center">
+                    <div class="col-xl-6 wow fadeIn" data-wow-delay="0.1s">
+                        <div class="border-white bg-primary" style="border-style: double;">
+                            <img src="img/2freesouls.jpg" class="img-fluid w-100" alt="">
+                        </div>
+                    </div>
+                    <div class="col-xl-6">
+                        <div class="wow fadeIn" data-wow-delay="0.3s">
+                            <h5 class=" text-primary fw-bold mb-4">Us</h5>
+                            <h1 class="display-5 text-white mb-4">2 free souls together</h1>
+                            <p class="text-white fs-5 mb-4">We’re both pretty—you in a very femme way, me in a femme-masc way. We could break necks when we walk in the room, everyone turning their heads toward us. We’re a cute couple, a lovely couple, two free souls together.
+                            </p>
+                            <div class="tab-class bg-secondary p-4">
+                                <ul class="nav d-flex mb-4">
+                                    <li class="nav-item">
+                                        <a class="d-flex py-2 text-center bg-white active" data-bs-toggle="pill" href="#tab-1">
+                                            <span class="text-dark" style="width: 150px;">Leane</span>
+                                        </a>
+                                    </li>
+                                    <li class="nav-item">
+                                        <a class="d-flex py-2 mx-3 text-center bg-white" data-bs-toggle="pill" href="#tab-2">
+                                            <span class="text-dark" style="width: 150px;">Maray</span>
+                                        </a>
+                                    </li>
+                                </ul>
+                                <div class="tab-content">
+                                    <div id="tab-1" class="tab-pane fade show p-0 active">
+                                        <div class="row">
+                                            <div class="col-12">
+                                                <div class="d-flex">
+                                                    <div class="me-4">
+                                                        <img src="img/leane.jpg" class="img-fluid w-100 img-border" alt="">
+                                                    </div>
+                                                    <div class="text-start my-auto">
+                                                        <h5 class="text-white fw-bold">Leane</h5>
+                                                        <p class="text-white mb-3">The femme, cutesy, and hottie <br> Born June 3, 1998
+                                                        </p>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div id="tab-2" class="tab-pane fade show p-0">
+                                        <div class="row">
+                                            <div class="col-12">
+                                                <div class="d-flex">
+                                                    <div class="me-4">
+                                                        <img src="img/maray.jpg" class="img-fluid w-100 img-border" alt="">
+                                                    </div>
+                                                    <div class="text-start my-auto">
+                                                        <h5 class="text-white fw-bold">Maray</h5>
+                                                        <p class="text-white mb-3">The femme-masc, baddie, and crybaby <br> Born July 16, 1999
+                                                        </p>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- About End -->
+
+
+        <!-- Story Start -->
+        <div class="container-fluid story position-relative py-5" id="weddingTimeline">
+            <div class="container position-relative py-5">
+                <div class="text-center mb-5 wow fadeInUp" data-wow-delay="0.1s">
+                    <h5 class="text-uppercase text-primary fw-bold mb-4">Story</h5>
+                    <h1 class="display-4">Our Love Story</h1>
+                </div>
+                <div class="story-timeline">
+                    <div class="row wow fadeInUp" data-wow-delay="0.2s">
+                        <div class="col-md-6 text-end border-0 border-top border-end border-secondary p-4">
+                            <div class="d-inline-flex align-items-center h-100">
+                                <img src="img/story1.jpg" class="img-fluid w-100 img-border" alt="">
+                            </div>
+                        </div>
+                        <div class="col-md-6 border-start border-top border-secondary p-4 pe-0">
+                            <div class="h-100 d-flex flex-column justify-content-center bg-secondary p-4">
+                                <p class="text-uppercase mb-2" style="letter-spacing: 3px;">First Meet</h4>
+                                <p class="m-0 fs-5">I don't actually remember the exact date I first saw you, but I remember staring at you—blue long sleeves and a pair of white bulky sneakers.</p>
+                                <p class="m-0 fs-5">Like the picture you see on the left.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="row flex-column-reverse flex-md-row wow fadeInUp" data-wow-delay="0.3s">
+                        <div class="col-md-6 text-end border-end border-top border-secondary p-4 ps-0">
+                            <div class="h-100 d-flex flex-column justify-content-center bg-secondary p-4">
+                                <p class="text-uppercase mb-2" style="letter-spacing: 3px;">First Date - December 15, 2025</h4>
+                                <p class="m-0 fs-5">It was hard inviting you on a date, first time wasn't a charm for me, it was the 3rd. That third time wasn't even planned well, I just took the chance na samahan ka sa Juan Cafe and asked if I could walk you home (which you probably regretted, 'cause it was a lot of walking). But that evening was one of the best I've had. I know you didn't like dusk, and I didn't know exactly what you felt then, but until now, I'm so glad I invited you.</p>
+
+                            </div>
+                        </div>
+                        <div class="col-md-6 border-start border-top border-secondary p-4">
+                            <div class="d-inline-flex align-items-center h-100">
+                                <img src="img/story2.jpg" class="img-fluid w-100 img-border" alt="">
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="row wow fadeInUp" data-wow-delay="0.5s">
+                        <div class="col-md-6 text-end border-0 border-top border-end border-secondary p-4">
+                            <div class="d-inline-flex align-items-center h-100">
+                                <img src="img/story3.jpg" class="img-fluid w-100 img-border" alt="">
+                            </div>
+                        </div>
+                        <div class="col-md-6 border-start border-top border-secondary p-4 pe-0">
+                            <div class="h-100 d-flex flex-column justify-content-center bg-secondary p-4">
+                                <p class="text-uppercase mb-2" style="letter-spacing: 3px;">First Proposal - April 23, 2026</h4>
+                                <p class="m-0 fs-5">Remember this day? This was my very first formal proposal, without the ring. I may have ruined it, and I can't remember the exact words I said, but I still remember how my heart felt when I was asking you.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="row flex-column-reverse flex-md-row wow fadeInUp" data-wow-delay="0.6s">
+                        <div class="col-md-6 text-end border-end border-top border-secondary p-4 ps-0">
+                            <div class="h-100 d-flex flex-column justify-content-center bg-secondary p-4">
+                                <p class="text-uppercase mb-2" style="letter-spacing: 3px;">The Proposal - June 18, 2026</h4>
+                                <p class="m-0 fs-5">The proposal wasn't as romantic, cheesy, or scenic as the first one, I'd say it was the most spontaneous. Hear me out, it's not that there weren't plans or visions, because there were a lot. It just didn't go my way. But I believe it went our way, just how we live and do things that excite us and make our relationship more fun. Over dinner, under the roof of our first shared apartment, and we both know there were sparks.</p>
+                                <p class="m-0 fs-5">P.S. The picture was the first version of the ring.</p>
+                            </div>
+                        </div>
+                        <div class="col-md-6 border-start border-top border-secondary p-4">
+                            <div class="d-inline-flex align-items-center h-100">
+                                <img src="img/story4.jpeg" class="img-fluid w-100 img-border" alt="">
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+        <!-- Story End -->
+
+
+        <!--- Wedding Date -->
+        <div class="container-fluid wedding-date-bg position-relative py-5">
+            <div class="anniversary-container">
+
+                <div class="anniversary-date">
+                    December 21, 2026
+                </div>
+
+                <h1 class="anniversary-title">
+                    Our First Anniversary
+                </h1>
+
+                <div class="countdown">
+
+                    <div class="time-box">
+                        <span id="days">00</span>
+                        <label>Days</label>
+                    </div>
+
+                    <div class="time-box">
+                        <span id="hours">00</span>
+                        <label>Hours</label>
+                    </div>
+
+                    <div class="time-box">
+                        <span id="minutes">00</span>
+                        <label>Mins</label>
+                    </div>
+
+                    <div class="time-box">
+                        <span id="seconds">00</span>
+                        <label>Secs</label>
+                    </div>
+
+                </div>
+
+            </div>
+        </div>
+            <!-- <div class="container py-5 wow zoomIn" data-wow-delay="0.1s">
+                <div class="text-center bg-light p-5">
+                    <div class="wedding-date-content">
+                        <div class="d-inline-block border-end-0 border-start-0 border-secondary p-2 mb-4" >
+                            <p class="text-dark fw-bold mb-0" style="letter-spacing: 3px;">December 21, 2026</p>
+                        </div>
+                        <h1 class="display-4">Our First Annniversary</h1>
+                        <div class="d-flex align-items-center justify-content-center mb-5">
+                            <div class="text-dark fs-2 me-4">
+                                <div>00</div>
+                                <span>Days</span>
+                            </div>
+                            <div class="text-dark fs-2 me-4">
+                                <div>00</div>
+                                <span>Hours</span>
+                            </div>
+                            <div class="text-dark fs-2 me-4">
+                                <div>00</div>
+                                <span>Mins</span>
+                            </div>
+                            <div class="text-dark fs-2 me-0">
+                                <div>00</div>
+                                <span>Secs</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div> -->
+        <!-- Wedding Date -->
+
+
+        <!-- Gallery Start -->
+        <div class="container-fluid gallery position-relative py-5" id="weddingGallery">
+            <div class="container position-relative py-5">
+                <div class="pinterest-gallery">
+
+                    <div class="gallery-item">
+                        <img src="img/gallery1.jpg" alt="Gallery Image">
+                    </div>
+
+                    <div class="gallery-item">
+                        <img src="img/gallery2.jpg" alt="Gallery Image">
+                    </div>
+
+                    <div class="gallery-item">
+                        <img src="img/gallery3.jpg" alt="Gallery Image">
+                    </div>
+
+                    <div class="gallery-item">
+                        <img src="img/gallery4.jpeg" alt="Gallery Image">
+                    </div>
+
+                    <div class="gallery-item">
+                        <img src="img/gallery5.jpeg" alt="Gallery Image">
+                    </div>
+
+                    <div class="gallery-item">
+                        <img src="img/gallery6.jpeg" alt="Gallery Image">
+                    </div>
+
+                    <div class="gallery-item">
+                        <img src="img/gallery7.jpeg" alt="Gallery Image">
+                    </div>
+
+                    <div class="gallery-item">
+                        <img src="img/gallery8.jpeg" alt="Gallery Image">
+                    </div>
+
+                    <div class="gallery-item">
+                        <img src="img/gallery9.jpeg" alt="Gallery Image">
+                    </div>
+
+                    <div class="gallery-item">
+                        <img src="img/gallery10.jpeg" alt="Gallery Image">
+                    </div>
+
+                    <div class="gallery-item">
+                        <img src="img/gallery11.jpeg" alt="Gallery Image">
+                    </div>
+
+                    <div class="gallery-item">
+                        <img src="img/gallery12.jpeg" alt="Gallery Image">
+                    </div>
+
+                    <div class="gallery-item">
+                        <img src="img/gallery13.jpeg" alt="Gallery Image">
+                    </div>
+
+                    <div class="gallery-item">
+                        <img src="img/gallery14.jpeg" alt="Gallery Image">
+                    </div>
+
+                    <div class="gallery-item">
+                        <img src="img/gallery15.jpeg" alt="Gallery Image">
+                    </div>
+
+                    <div class="gallery-item">
+                        <img src="img/gallery16.jpeg" alt="Gallery Image">
+                    </div>
+
+                    <div class="gallery-item">
+                        <img src="img/gallery17.jpeg" alt="Gallery Image">
+                    </div>
+
+                    <div class="gallery-item">
+                        <img src="img/gallery18.jpeg" alt="Gallery Image">
+                    </div>
+
+                    <div class="gallery-item">
+                        <img src="img/gallery19.jpeg" alt="Gallery Image">
+                    </div>
+
+                    <div class="gallery-item">
+                        <img src="img/gallery20.jpeg" alt="Gallery Image">
+                    </div>
+
+                    <div class="gallery-item">
+                        <img src="img/gallery21.jpeg" alt="Gallery Image">
+                    </div>
+
+                    <div class="gallery-item">
+                        <img src="img/gallery22.jpeg" alt="Gallery Image">
+                    </div>
+
+                    <div class="gallery-item">
+                        <img src="img/gallery23.jpeg" alt="Gallery Image">
+                    </div>
+
+                    <div class="gallery-item">
+                        <img src="img/gallery24.jpeg" alt="Gallery Image">
+                    </div>
+
+                    <div class="gallery-item">
+                        <img src="img/gallery25.jpeg" alt="Gallery Image">
+                    </div>
+
+                    <div class="gallery-item">
+                        <img src="img/gallery26.jpeg" alt="Gallery Image">
+                    </div>
+
+                    <div class="gallery-item">
+                        <img src="img/gallery27.jpg" alt="Gallery Image">
+                    </div>
+
+                    <div class="gallery-item">
+                        <img src="img/gallery28.jpg" alt="Gallery Image">
+                    </div>
+
+                    <div class="gallery-item">
+                        <img src="img/gallery29.jpg" alt="Gallery Image">
+                    </div>
+
+                    <div class="gallery-item">
+                        <img src="img/gallery30.jpg" alt="Gallery Image">
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+
+
+        <!-- Copyright Start -->
+        <div class="container-fluid copyright py-4">
+            <div class="container">
+                <div class="row g-4 align-items-center">
+                    <div class="col-md-6 text-center text-md-start mb-md-0">
+                        <span class="text-light"><a href="#"><i class="fas fa-copyright text-light me-2"></i>Leane & Maray</a>, All right reserved.</span>
+                    </div>
+                    <div class="col-md-6 text-center text-md-end text-white">
+                        <!--/*** This template is free as long as you keep the below author’s credit link/attribution link/backlink. ***/-->
+                        <!--/*** If you'd like to use the template without the below author’s credit link/attribution link/backlink, ***/-->
+                        <!--/*** you can purchase the Credit Removal License from "https://htmlcodex.com/credit-removal". ***/-->
+                        Designed By <a class="border-bottom" href=#>Maray</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Copyright End -->
+
+
+
+        <!-- Back to Top -->
+        <a href="#" class="btn btn-primary btn-primary-outline-0 btn-md-square back-to-top"><i class="fa fa-arrow-up"></i></a>   
+
+        
+    <!-- JavaScript Libraries -->
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.4/jquery.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="lib/wow/wow.min.js"></script>
+    <script src="lib/easing/easing.min.js"></script>
+    <script src="lib/waypoints/waypoints.min.js"></script>
+    <script src="lib/lightbox/js/lightbox.min.js"></script>
+    
+
+    <!-- Template Javascript -->
+    <script src="js/main.js"></script>
+    </body>
+
+</html>
+
+<script>
+    const targetDate = new Date(
+        "2026-12-21T00:00:00+08:00"
+    ).getTime();
+
+    function updateCountdown() {
+
+        const now = new Date().getTime();
+
+        const distance = Math.max(0, targetDate - now);
+
+        const days = Math.floor(
+            distance / (1000 * 60 * 60 * 24)
+        );
+
+        const hours = Math.floor(
+            (distance / (1000 * 60 * 60)) % 24
+        );
+
+        const minutes = Math.floor(
+            (distance / (1000 * 60)) % 60
+        );
+
+        const seconds = Math.floor(
+            (distance / 1000) % 60
+        );
+
+        document.getElementById("days").innerHTML =
+            String(days).padStart(2, "0");
+
+        document.getElementById("hours").innerHTML =
+            String(hours).padStart(2, "0");
+
+        document.getElementById("minutes").innerHTML =
+            String(minutes).padStart(2, "0");
+
+        document.getElementById("seconds").innerHTML =
+            String(seconds).padStart(2, "0");
+    }
+
+    updateCountdown();
+
+    setInterval(updateCountdown, 1000);
+</script>
