@@ -611,9 +611,11 @@
 </html>
 
 <script>
-    const targetDate = new Date(
-        "2026-12-21T00:00:00+08:00"
-    ).getTime();
+    // const targetDate = new Date(
+    //     "2026-12-21T00:00:00+08:00"
+    // ).getTime();
+    // TEST MODE: Countdown starts at 1 minute
+const targetDate = Date.now() + (1 * 60 * 1000);
 
     function updateCountdown() {
 
